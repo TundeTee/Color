@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Color Chart</title>
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+  integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" rel="stylesheet" />
+ <!-- <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" /> -->
+</head>
+<body>
+ <div class="container">
+  <h1>Color Chart</h1>
+  <div class="generate" id="generate">
+   <button id="generate-btn"><i class="fas fa-sync-alt"></i> Generate Color</button>
+  </div>
+  <div class="palette-container">
+  <div class="color-box" id="color-box">
+   <div class="color" style="background-color: #4287f5;"></div>
+    <div class="color-info">
+      <span class="hex-value">#4287F5</span>
+     <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+     </div>
+  </div>
+
+  <div class="color-box" id="color-box">
+   <div class="color" style="background-color: #b82e2e;"></div>
+   <div class="color-info">
+    <span class="hex-value">#B82E2E</span>
+    <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+   </div>
+  </div>
+ 
+  <div class="color-box" id="color-box">
+   <div class="color" style="background-color: #2eb843;"></div>
+   <div class="color-info">
+    <span class="hex-value">#2EB843</span>
+    <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+   </div>
+  </div>
+
+  <div class="color-box" id="color-box">
+   <div class="color" style="background-color: #b82e77;"></div>
+   <div class="color-info">
+    <span class="hex-value">#B82E77</span>
+    <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+   </div>
+  </div>
+  <div class="color-box" id="color-box">
+   <div class="color" style="background-color: #212121;"></div>
+   <div class="color-info">
+    <span class="hex-value">#212121</span>
+    <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+   </div>
+  </div>
+  </div>
+ </div>
+<script src="design.js"></script>
+</body>
+</html>
